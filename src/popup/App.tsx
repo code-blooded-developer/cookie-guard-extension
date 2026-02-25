@@ -19,7 +19,7 @@ export default function App() {
   const [siteOn, setSiteOn] = useState(true);
   const [domain, setDomain] = useState<string>("");
   const [lastAction, setLastActionState] = useState<LastActionEntry | null>(
-    null
+    null,
   );
 
   /**
@@ -152,21 +152,10 @@ export default function App() {
       {/* Header */}
       <header className="header">
         <div className="header-icon" aria-hidden="true">
-          <svg
-            width="16"
-            height="16"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2.5"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          >
-            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-          </svg>
+          <img src="icons/icon-48.png" alt="Minimal Cookie Guard icon" />
         </div>
         <div className="header-text">
-          <h1>Cookie Guard</h1>
+          <h1>Minimal Cookie Guard</h1>
           {domain && (
             <div className="domain" title={domain}>
               {domain}
